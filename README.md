@@ -370,6 +370,8 @@ and business recommendations.
 
 ## 9. Reproducibility
 
+### 9.1. Dataset
+
 The dataset is not redistributed in this repository.
 
 Authorized users can reproduce the analysis by placing
@@ -377,21 +379,49 @@ the original educational dataset at:
 
     data/vehicles.csv
 
-The notebook should be executed sequentially in a
-compatible Python environment.
+### 9.2. Software Environment
 
-Core technologies include:
+The analysis was developed using the following
+software environment:
 
-- Python
-- Jupyter Notebook
-- pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- scikit-learn
+| Technology | Version |
+|---|---|
+| Python | 3.12.10 |
+| pandas | 3.1.2 |
+| NumPy | 2.5.5 |
+| Matplotlib | 3.11.2 |
+| Seaborn | 0.13.2 |
+| scikit-learn | 1.9.1 |
+| Jupyter Notebook | 7.6.6 |
+
+The principal Python dependencies are documented in
+[requirements.txt](requirements.txt).
+
+### 9.3. Execution Instructions
+
+1. Install Python 3.12.10.
+2. Create and activate a Python virtual environment.
+3. Install the required Python packages:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Place the original dataset in the data directory.
+5. Launch Jupyter Notebook:
+
+   ```bash
+   jupyter notebook
+   ```
+
+6. Open prompt_II.ipynb and execute all cells sequentially.
 
 A fixed random state of 42 is used for reproducible
 sampling and group-based data splitting.
+
+Exact numerical reproducibility may depend on the
+operating system, hardware architecture, and versions
+of indirect software dependencies.
 
 ## 10. Limitations and Future Research
 
